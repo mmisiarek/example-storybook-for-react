@@ -52,7 +52,7 @@
     "style-loader": "^0.12.3",
     "todomvc-app-css": "^2.0.1",
     "webpack": "^1.9.11",
-    "webpack-dev-middleware": "^1.2.0",
+    "webpack-dev-middleware": "^8.8.0",
     "webpack-hot-middleware": "^2.9.1"
   }
 }
